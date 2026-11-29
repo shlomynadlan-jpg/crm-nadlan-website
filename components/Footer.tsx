@@ -101,7 +101,7 @@ export default async function Footer() {
           </div>
         )}
 
-        <div className="border-t border-slate-800 mt-10 pt-6 text-center text-slate-500 text-sm">
+        <div className="border-t border-slate-800 mt-10 pt-6 text-center text-slate-400 text-sm">
           © {new Date().getFullYear()} {companyName} — {t('footer.rights')}
         </div>
       </div>

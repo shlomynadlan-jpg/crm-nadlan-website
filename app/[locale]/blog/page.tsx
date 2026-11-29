@@ -129,7 +129,7 @@ export default async function BlogPage({ params }: { params: Promise<{ locale: s
                   priority
                 />
                 <span className="absolute top-4 right-4 text-xs font-bold px-3 py-1.5 rounded-full text-white shadow-md"
-                  style={{ background: '#C9A84C' }}>
+                  style={{ background: '#8A6A1E' }}>
                   {t('featured')}
                 </span>
               </div>

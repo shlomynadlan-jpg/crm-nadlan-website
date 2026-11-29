@@ -50,7 +50,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           <div className="max-w-6xl mx-auto">
             <div className="flex items-end justify-between mb-10">
               <div>
-                <p className="text-sm font-bold tracking-widest uppercase mb-2" style={{ color: '#C9A84C' }}>
+                <p className="text-sm font-bold tracking-widest uppercase mb-2" style={{ color: '#8A6A1E' }}>
                   {t('home.featuredLabel')}
                 </p>
                 <h2 className="text-4xl font-black" style={{ color: '#0a1e3d' }}>{t('home.featuredTitle')}</h2>
@@ -81,7 +81,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         <section className="pb-16 px-6" style={{ background: '#fff' }}>
           <div className="max-w-6xl mx-auto">
             <div className="mb-6">
-              <p className="text-sm font-bold tracking-widest uppercase mb-2" style={{ color: '#C9A84C' }}>
+              <p className="text-sm font-bold tracking-widest uppercase mb-2" style={{ color: '#8A6A1E' }}>
                 {t('home.categoriesLabel')}
               </p>
               <h2 className="text-3xl font-black" style={{ color: '#0a1e3d' }}>{t('home.categoriesTitle')}</h2>
@@ -113,7 +113,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         {/* ── About + Service Areas (SEO content) ── */}
         <section className="py-16 px-6" style={{ background: '#fff', borderTop: '1px solid #edf2f8' }}>
           <div className="max-w-4xl mx-auto">
-            <p className="text-sm font-bold tracking-widest uppercase mb-2" style={{ color: '#C9A84C' }}>
+            <p className="text-sm font-bold tracking-widest uppercase mb-2" style={{ color: '#8A6A1E' }}>
               {t('home.aboutLabel')}
             </p>
             <h2 className="text-3xl md:text-4xl font-black mb-6" style={{ color: '#0a1e3d' }}>
@@ -126,7 +126,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               {t('home.aboutP2')}
             </p>
 
-            <p className="text-sm font-bold tracking-widest uppercase mb-2" style={{ color: '#C9A84C' }}>
+            <p className="text-sm font-bold tracking-widest uppercase mb-2" style={{ color: '#8A6A1E' }}>
               {t('home.areasLabel')}
             </p>
             <h3 className="text-2xl md:text-3xl font-black mb-4" style={{ color: '#0a1e3d' }}>
@@ -142,7 +142,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   className="flex items-start gap-2 p-3 rounded-lg"
                   style={{ background: '#f4f8fd', border: '1px solid #e2ecf7', color: '#2d5a80' }}
                 >
-                  <span style={{ color: '#C9A84C' }}>◆</span>
+                  <span style={{ color: '#8A6A1E' }}>◆</span>
                   <span className="text-sm font-medium">{t(`home.${k}`)}</span>
                 </li>
               ))}
@@ -153,7 +153,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         {/* ── Why Us ── */}
         <section className="py-16 px-6" style={{ background: '#f4f8fd', borderTop: '1px solid #dde8f5' }}>
           <div className="max-w-6xl mx-auto">
-            <p className="text-sm font-bold tracking-widest uppercase mb-2" style={{ color: '#C9A84C' }}>{t('home.whyLabel')}</p>
+            <p className="text-sm font-bold tracking-widest uppercase mb-2" style={{ color: '#8A6A1E' }}>{t('home.whyLabel')}</p>
             <h2 className="text-4xl font-black mb-10" style={{ color: '#0a1e3d' }}>{t('home.whyTitle')}</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {[
@@ -174,7 +174,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                       {icon}
                     </div>
                     <h3 className="text-lg font-black mb-2" style={{ color: '#0a1e3d' }}>{title}</h3>
-                    <p className="text-base leading-relaxed" style={{ color: '#6a90b0' }}>{desc}</p>
+                    <p className="text-base leading-relaxed" style={{ color: '#4A6F8E' }}>{desc}</p>
                   </div>
                 </Reveal>
               ))}

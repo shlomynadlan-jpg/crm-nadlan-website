@@ -306,12 +306,12 @@ export default function HeroSection({ totalCount, forSale, forRent, wantedCount,
                       </p>
                       <p style={{ fontSize: 14, color: '#fff', fontWeight: 700, marginBottom: 5 }}>
                         {p.city}
-                        {p.gross_size ? <span style={{ color: 'rgba(255,255,255,0.45)', fontWeight: 400, fontSize: 12 }}> · {p.gross_size} מ״ר</span> : null}
+                        {p.gross_size ? <span style={{ color: 'rgba(255,255,255,0.6)', fontWeight: 400, fontSize: 12 }}> · {p.gross_size} מ״ר</span> : null}
                       </p>
                       {price ? (
                         <p style={{ fontSize: 15, color: '#C9A84C', fontWeight: 800 }}>
                           {formatPrice(price)}
-                          {isRent ? <span style={{ fontSize: 10, color: 'rgba(255,255,255,0.4)', fontWeight: 400 }}> /מ</span> : null}
+                          {isRent ? <span style={{ fontSize: 10, color: 'rgba(255,255,255,0.6)', fontWeight: 400 }}> /מ</span> : null}
                         </p>
                       ) : (
                         <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.35)' }}>{t('deal.priceOnRequest')}</p>

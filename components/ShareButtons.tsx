@@ -5,8 +5,8 @@ export default async function ShareButtons({ url, title }: { url: string; title:
   const t = await getTranslations('propertyPage.share')
   const text = encodeURIComponent(`${title}\n${url}`)
   const links = [
-    { label: 'WhatsApp', href: `https://wa.me/?text=${text}`, bg: '#25D366' },
-    { label: 'Facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`, bg: '#1877F2' },
+    { label: 'WhatsApp', href: `https://wa.me/?text=${text}`, bg: '#15803D' },
+    { label: 'Facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`, bg: '#1565D8' },
     { label: t('email'), href: `mailto:?subject=${encodeURIComponent(title)}&body=${text}`, bg: '#475569' },
   ]
 

@@ -19,7 +19,7 @@ export default function PropertyCard({ p }: { p: Property }) {
   const priceLabel = isRent ? t('deal.rentPrice') : isBoth ? t('deal.saleOrRent') : t('deal.salePrice')
   const price = isRent ? p.rent_price : p.price
   const badgeText = isRent ? t('deal.forRent') : isBoth ? t('deal.both') : t('deal.forSale')
-  const badgeColor = isRent ? '#0077B6' : isBoth ? '#7C3AED' : '#C9A84C'
+  const badgeColor = isRent ? '#0077B6' : isBoth ? '#7C3AED' : '#8A6A1E'
 
   return (
     <Link href={`/properties/${p.id}`}>
@@ -48,7 +48,7 @@ export default function PropertyCard({ p }: { p: Property }) {
           </div>
           {/* Property ID — bottom left on image */}
           <div className="absolute bottom-2 left-3">
-            <span className="text-xs font-mono px-2 py-0.5 rounded-full" style={{ background: 'rgba(0,0,0,0.5)', color: 'rgba(255,255,255,0.85)', backdropFilter: 'blur(4px)' }}>
+            <span className="text-xs font-mono px-2 py-0.5 rounded-full" style={{ background: 'rgba(0,0,0,0.65)', color: '#fff', backdropFilter: 'blur(4px)' }}>
               #{p.id}
             </span>
           </div>
@@ -68,7 +68,7 @@ export default function PropertyCard({ p }: { p: Property }) {
             <div className="absolute bottom-0 left-0 right-0 flex justify-center pb-2">
               <span
                 className="text-xs px-3 py-1 rounded-full"
-                style={{ background: 'rgba(0,0,0,0.55)', color: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(4px)' }}
+                style={{ background: 'rgba(0,0,0,0.65)', color: '#fff', backdropFilter: 'blur(4px)' }}
               >
                 {t('card.aiDisclaimer')}
               </span>
@@ -118,7 +118,7 @@ export default function PropertyCard({ p }: { p: Property }) {
                 <>
                   <div>
                     <p className="text-xs text-slate-400">{t('deal.salePrice')}</p>
-                    <p className="font-bold text-base" style={{ color: '#C9A84C' }}>
+                    <p className="font-bold text-base" style={{ color: '#8A6A1E' }}>
                       {formatPrice(p.price)}
                     </p>
                   </div>
@@ -131,8 +131,8 @@ export default function PropertyCard({ p }: { p: Property }) {
                 </>
               ) : (
                 <div>
-                  <p className="text-xs text-slate-400 mb-0.5">{priceLabel}</p>
-                  <p className="font-bold text-lg" style={{ color: isRent ? '#0077B6' : '#C9A84C' }}>
+                  <p className="text-xs text-slate-500 mb-0.5">{priceLabel}</p>
+                  <p className="font-bold text-lg" style={{ color: isRent ? '#0077B6' : '#8A6A1E' }}>
                     {formatPrice(price)}
                   </p>
                 </div>

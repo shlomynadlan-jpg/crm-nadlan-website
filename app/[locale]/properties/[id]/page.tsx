@@ -95,7 +95,7 @@ export default async function PropertyPage({ params }: { params: Promise<{ id: s
   const isRent = deal.includes('השכרה') && !deal.includes('מכירה')
   const isBoth = deal.includes('מכירה') && deal.includes('השכרה')
   const badgeText = isRent ? t('deal.forRent') : isBoth ? t('deal.both') : t('deal.forSale')
-  const badgeColor = isRent ? '#0077B6' : isBoth ? '#7C3AED' : '#C9A84C'
+  const badgeColor = isRent ? '#0077B6' : isBoth ? '#7C3AED' : '#8A6A1E'
 
   const salePrice = property.price
   const rentPrice = property.rent_price
@@ -206,7 +206,7 @@ export default async function PropertyPage({ params }: { params: Promise<{ id: s
               aiDisclaimer={isAI ? (
                 <span
                   className="text-xs px-4 py-1.5 rounded-full"
-                  style={{ background: 'rgba(0,0,0,0.55)', color: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(4px)' }}
+                  style={{ background: 'rgba(0,0,0,0.65)', color: '#fff', backdropFilter: 'blur(4px)' }}
                 >
                   {t('card.aiDisclaimer')}
                 </span>
@@ -227,15 +227,15 @@ export default async function PropertyPage({ params }: { params: Promise<{ id: s
                   <>
                     {salePrice && (
                       <div>
-                        <p className="text-xs text-slate-400 mb-0.5">{t('deal.salePrice')}</p>
-                        <p className="text-3xl font-extrabold" style={{ color: '#C9A84C' }}>
+                        <p className="text-xs text-slate-500 mb-0.5">{t('deal.salePrice')}</p>
+                        <p className="text-3xl font-extrabold" style={{ color: '#8A6A1E' }}>
                           {formatPrice(salePrice)}
                         </p>
                       </div>
                     )}
                     {rentPrice && (
                       <div>
-                        <p className="text-xs text-slate-400 mb-0.5">{t('deal.rentPrice')}</p>
+                        <p className="text-xs text-slate-500 mb-0.5">{t('deal.rentPrice')}</p>
                         <p className="text-3xl font-extrabold" style={{ color: '#0077B6' }}>
                           {formatPrice(rentPrice)}
                         </p>

@@ -58,7 +58,7 @@ export default async function WantedPage({ params }: { params: Promise<{ locale:
             <>
               <div className="flex items-center justify-between mb-8">
                 <div>
-                  <p className="text-sm font-bold tracking-widest uppercase mb-1" style={{ color: '#C9A84C' }}>
+                  <p className="text-sm font-bold tracking-widest uppercase mb-1" style={{ color: '#8A6A1E' }}>
                     {t('activeRequestsLabel')}
                   </p>
                   <h2 className="text-3xl font-black" style={{ color: '#0a1e3d' }}>
