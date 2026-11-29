@@ -4,6 +4,7 @@ import CookieSettingsLink from '@/components/CookieSettingsLink'
 import { getCities } from '@/lib/properties'
 import { citySlug } from '@/lib/cities'
 import { SERVICES } from '@/lib/services'
+import { SocialLinks } from '@/lib/social'
 
 export default async function Footer() {
   const t = await getTranslations()
@@ -85,6 +86,7 @@ export default async function Footer() {
                 </a>
               </li>
             </ul>
+            <SocialLinks className="mt-5" linkClassName="bg-white/10 text-slate-200 hover:bg-white/20 hover:text-white" />
           </div>
         </div>
 

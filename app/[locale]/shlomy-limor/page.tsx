@@ -6,6 +6,7 @@ import ContactForm from '@/components/ContactForm'
 import { buildSeo, INDEXED, BASE } from '@/lib/alternates'
 import { citySlug, SERVICE_AREAS } from '@/lib/cities'
 import { getCities } from '@/lib/properties'
+import { SOCIAL, SocialLinks } from '@/lib/social'
 import { setRequestLocale } from 'next-intl/server'
 
 export const revalidate = 3600
@@ -83,6 +84,8 @@ export default async function ShlomyLimorPage({ params }: { params: Promise<{ lo
         identifier: LICENSE,
       },
       knowsAbout: [...FIELDS.map(f => f.name), 'נדל״ן מסחרי'],
+      // Same person on other platforms — lets search/AI engines merge the profiles into one entity
+      sameAs: SOCIAL.map(s => s.href),
     },
   }
   const breadcrumbJsonLd = {
@@ -252,7 +255,8 @@ export default async function ShlomyLimorPage({ params }: { params: Promise<{ lo
                   <span>רישיון תיווך מס׳ {LICENSE}</span>
                 </li>
               </ul>
-              <p className="mt-8 text-sm text-blue-100">
+              <SocialLinks className="mt-6" linkClassName="bg-white/15 text-white hover:bg-white/25" />
+              <p className="mt-6 text-sm text-blue-100">
                 <Link href="/about" className="underline underline-offset-2 hover:text-white">על LS נדל״ן</Link>
                 {' · '}
                 <Link href="/properties" className="underline underline-offset-2 hover:text-white">כל הנכסים</Link>
