@@ -32,14 +32,6 @@ const FIELDS = [
 
 const ZONES = ['קריית אריה', 'סגולה', 'רמת סיב']
 
-// Same commitments already published on the About page — nothing new is claimed here
-const PRINCIPLES = [
-  { title: 'מידע מדויק', text: 'כל נכס נבדק לפני שהוא עולה לאתר: שטח, מחיר ומצב משפטי בסיסי.' },
-  { title: 'זמינות', text: 'מענה מהיר בטלפון, בוואטסאפ או במייל.' },
-  { title: 'ליווי אישי', text: 'סיורים בנכסים, ניהול משא ומתן וליווי עד החתימה.' },
-  { title: 'שקיפות', text: 'עמלת התיווך מוגדרת מראש בהזמנת שירותי תיווך כדין.' },
-]
-
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params
   return {
@@ -211,20 +203,19 @@ export default async function ShlomyLimorPage({ params }: { params: Promise<{ lo
           </div>
         </section>
 
-        {/* Principles */}
-        <section aria-labelledby="how-title" className="max-w-5xl mx-auto px-4 sm:px-6 py-14">
-          <h2 id="how-title" className="text-2xl md:text-3xl font-extrabold text-slate-900 mb-8">איך אני עובד</h2>
-          <ol className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            {PRINCIPLES.map((p, i) => (
-              <li key={p.title} className="flex gap-4 rounded-2xl bg-white p-5 ring-1 ring-slate-200">
-                <span aria-hidden="true" className="shrink-0 w-10 h-10 rounded-full flex items-center justify-center font-extrabold text-white" style={{ background: 'linear-gradient(135deg, #0077B6, #0F172A)' }}>{i + 1}</span>
-                <div>
-                  <h3 className="font-bold text-slate-900 mb-1">{p.title}</h3>
-                  <p className="text-sm text-slate-600 leading-relaxed">{p.text}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
+        {/* Company — the full story and working principles live on the About page */}
+        <section aria-labelledby="company-title" className="max-w-5xl mx-auto px-4 sm:px-6 py-14">
+          <div className="rounded-2xl bg-white p-6 md:p-8 ring-1 ring-slate-200 flex flex-col md:flex-row md:items-center gap-5">
+            <div className="flex-1">
+              <h2 id="company-title" className="text-2xl md:text-3xl font-extrabold text-slate-900 mb-2">LS נדל״ן</h2>
+              <p className="text-slate-600 leading-relaxed">
+                ייסדתי את LS נדל״ן בשנת 2019. החברה מלווה בעלי נכסים, שוכרים, רוכשים ומשקיעים בנכסים מסחריים ובנכסי מגורים ברחבי מרכז הארץ, מהחיפוש הראשון ועד חתימת ההסכם.
+              </p>
+            </div>
+            <Link href="/about" className="inline-flex items-center justify-center min-h-12 px-6 rounded-xl font-bold text-white shrink-0" style={{ background: 'linear-gradient(135deg, #0077B6, #0F172A)' }}>
+              על החברה ודרך העבודה
+            </Link>
+          </div>
         </section>
 
         {/* Contact */}

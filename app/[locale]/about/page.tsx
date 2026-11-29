@@ -30,6 +30,10 @@ type ContentMap = {
   subtitle: string
   whoTitle: string
   whoPara: string
+  founderTitle: string
+  founderName: string
+  founderText: string
+  founderCta: string
   specTitle: string
   specItems: { bold: string; text: string }[]
   howTitle: string
@@ -47,7 +51,11 @@ const CONTENT: Record<string, ContentMap> = {
     title: 'אודות LS נדל"ן',
     subtitle: 'מי אנחנו ואיך אנחנו עובדים',
     whoTitle: 'מי אנחנו',
-    whoPara: 'LS נדל״ן נוסדה בשנת 2019 על ידי שלומי לימור ולימור קטיעי חיון. החברה מתמחה בנכסים מסחריים ובנכסי מגורים ברחבי מרכז הארץ, ומלווה בעלי נכסים, שוכרים, רוכשים ומשקיעים — מהחיפוש הראשון ועד חתימת ההסכם.',
+    whoPara: 'LS נדל״ן נוסדה בשנת 2019 על ידי שלומי לימור. החברה מתמחה בנכסים מסחריים ובנכסי מגורים ברחבי מרכז הארץ, ומלווה בעלי נכסים, שוכרים, רוכשים ומשקיעים — מהחיפוש הראשון ועד חתימת ההסכם.',
+    founderTitle: "מי עומד מאחורי LS נדל״ן",
+    founderName: "שלומי לימור",
+    founderText: "מתווך נדל״ן מורשה (רישיון 3151306) ומייסד החברה. מתמחה בנכסים מסחריים, נכסים מניבים, מגורים ותיווך עסקים בפתח תקווה, גוש דן והשרון.",
+    founderCta: "להכיר את שלומי לימור",
     specTitle: 'במה אנחנו מתמחים',
     specItems: [
       { bold: 'משרדים', text: ' — השכרה ומכירה של שטחי משרדים, ממשרדי בוטיק ועד קומות שלמות במגדלים.' },
@@ -76,7 +84,11 @@ const CONTENT: Record<string, ContentMap> = {
     title: 'About LS Real Estate',
     subtitle: 'Who we are and how we work',
     whoTitle: 'Who We Are',
-    whoPara: 'LS Real Estate was founded in 2019 by Shlomy Limor and Limor Katieh Hiyon. The company specializes in commercial and residential properties across central Israel, guiding property owners, tenants, buyers, and investors — from the first search to signing the agreement.',
+    whoPara: 'LS Real Estate was founded in 2019 by Shlomy Limor. The company specializes in commercial and residential properties across central Israel, guiding property owners, tenants, buyers, and investors — from the first search to signing the agreement.',
+    founderTitle: "The Person Behind LS Real Estate",
+    founderName: "Shlomy Limor",
+    founderText: "Licensed real estate broker (license 3151306) and founder of the company, specializing in commercial, income-producing and residential property and business sales in Petah Tikva, Gush Dan and the Sharon.",
+    founderCta: "Meet Shlomy Limor (Hebrew)",
     specTitle: 'Our Specialties',
     specItems: [
       { bold: 'Offices', text: ' — Rental and sale of office spaces, from boutique offices to full floors in towers.' },
@@ -105,7 +117,11 @@ const CONTENT: Record<string, ContentMap> = {
     title: 'О компании LS Недвижимость',
     subtitle: 'Кто мы и как работаем',
     whoTitle: 'Кто мы',
-    whoPara: 'LS Недвижимость основана в 2019 году Шломи Лимором и Лимор Катье Хийон. Компания специализируется на коммерческой и жилой недвижимости по всему центральному Израилю и сопровождает владельцев, арендаторов, покупателей и инвесторов — от первого поиска до подписания договора.',
+    whoPara: 'LS Недвижимость основана в 2019 году Шломи Лимором. Компания специализируется на коммерческой и жилой недвижимости по всему центральному Израилю и сопровождает владельцев, арендаторов, покупателей и инвесторов — от первого поиска до подписания договора.',
+    founderTitle: "Кто стоит за LS Недвижимость",
+    founderName: "Шломи Лимор",
+    founderText: "Лицензированный брокер по недвижимости (лицензия 3151306) и основатель компании. Специализируется на коммерческой, доходной и жилой недвижимости и продаже бизнеса в Петах-Тикве, Гуш-Дане и Шароне.",
+    founderCta: "Познакомиться с Шломи Лимором (на иврите)",
     specTitle: 'Наши специализации',
     specItems: [
       { bold: 'Офисы', text: ' — аренда и продажа офисных помещений, от небольших офисов до целых этажей в башнях.' },
@@ -134,7 +150,11 @@ const CONTENT: Record<string, ContentMap> = {
     title: 'À Propos de LS Immobilier',
     subtitle: 'Qui sommes-nous et comment nous travaillons',
     whoTitle: 'Qui Sommes-Nous',
-    whoPara: 'LS Immobilier a été fondée en 2019 par Shlomy Limor et Limor Katieh Hiyon. L\'agence est spécialisée dans les biens commerciaux et résidentiels en Israël et accompagne propriétaires, locataires, acheteurs et investisseurs — de la première recherche jusqu\'à la signature du contrat.',
+    whoPara: 'LS Immobilier a été fondée en 2019 par Shlomy Limor. L\'agence est spécialisée dans les biens commerciaux et résidentiels en Israël et accompagne propriétaires, locataires, acheteurs et investisseurs — de la première recherche jusqu\'à la signature du contrat.',
+    founderTitle: "Qui se cache derrière LS Immobilier",
+    founderName: "Shlomy Limor",
+    founderText: "Agent immobilier agréé (licence 3151306) et fondateur de l'agence, spécialisé dans l'immobilier commercial, de rendement et résidentiel et la cession d'entreprises à Petah Tikva, dans le Gush Dan et le Sharon.",
+    founderCta: "Découvrir Shlomy Limor (en hébreu)",
     specTitle: 'Nos Spécialités',
     specItems: [
       { bold: 'Bureaux', text: ' — Location et vente de bureaux, des petits espaces aux étages entiers en tour.' },
@@ -181,11 +201,36 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
     ],
   }
 
+  // Ties this page to the organization entity (layout) and its founder (personal page)
+  const aboutJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    url: `${BASE}/${locale}/about`,
+    name: c.title,
+    inLanguage: locale,
+    mainEntity: { '@id': `${BASE}/#organization` },
+  }
+
   return (
     <LegalPage title={c.title} subtitle={c.subtitle}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutJsonLd) }} />
       <h2>{c.whoTitle}</h2>
       <p>{c.whoPara}</p>
+
+      <h2>{c.founderTitle}</h2>
+      <div className="not-prose flex flex-col sm:flex-row items-center sm:items-start gap-5 rounded-2xl p-5 mb-4" style={{ background: '#f4f8fd', border: '1px solid #dde8f5' }}>
+        <div aria-hidden="true" className="relative shrink-0 w-28 h-28 rounded-2xl overflow-hidden ring-4 ring-[#C9A227]/60 bg-slate-200">
+          <span className="absolute inset-0 bg-no-repeat" style={{ backgroundImage: 'url(/shlomy-limor.webp)', backgroundSize: '165%', backgroundPosition: '50% 5%' }} />
+        </div>
+        <div className="text-center sm:text-start">
+          <h3 className="text-xl font-extrabold text-slate-900 mb-1">{c.founderName}</h3>
+          <p>{c.founderText}</p>
+          <Link href="/shlomy-limor" locale="he" className="inline-flex items-center min-h-11 px-5 rounded-xl font-bold !text-white !no-underline" style={{ background: 'linear-gradient(135deg, #0077B6, #023E8A)' }}>
+            {c.founderCta}
+          </Link>
+        </div>
+      </div>
 
       <h2>{c.specTitle}</h2>
       <ul>

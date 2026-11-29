@@ -100,6 +100,8 @@ const orgJsonLd = {
     { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'תיווך דירות מגורים' } },
   ],
   foundingDate: '2019',
+  // Same @id as the Person on the personal page, so search/AI engines link company and founder
+  founder: { '@type': 'Person', '@id': `${BASE}/he/shlomy-limor#person`, name: 'שלומי לימור', url: `${BASE}/he/shlomy-limor` },
   slogan: 'תיווך נדל״ן מסחרי ומגורים עם ליווי אישי מהחיפוש ועד החתימה',
 }
 
