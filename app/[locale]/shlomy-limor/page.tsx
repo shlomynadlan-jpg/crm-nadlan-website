@@ -255,7 +255,7 @@ export default async function ShlomyLimorPage({ params }: { params: Promise<{ lo
                   <span>רישיון תיווך מס׳ {LICENSE}</span>
                 </li>
               </ul>
-              <SocialLinks className="mt-6" linkClassName="bg-white/15 text-white hover:bg-white/25" />
+              <SocialLinks className="mt-6" linkClassName="ring-2 ring-white/30" />
               <p className="mt-6 text-sm text-blue-100">
                 <Link href="/about" className="underline underline-offset-2 hover:text-white">על LS נדל״ן</Link>
                 {' · '}

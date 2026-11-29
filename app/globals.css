@@ -273,7 +273,6 @@ html.js.a11y-no-motion .reveal {
 .social-float ul {
   display: flex;
   flex-direction: column;
-  background: #0F172A;
   border-radius: 0 12px 12px 0;
   box-shadow: 0 6px 20px rgba(0,0,0,0.2);
   overflow: hidden;
@@ -287,7 +286,7 @@ html.js.a11y-no-motion .reveal {
   color: #fff;
   transition: background .2s, color .2s;
 }
-.social-float a:hover, .social-float a:focus-visible { background: #C9A84C; color: #0F172A; }
+.social-float a:hover, .social-float a:focus-visible { filter: brightness(1.15); }
 .social-float a:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
 /* Mobile: horizontal, bottom-center between the WhatsApp (left) and accessibility (right) buttons */
 @media (max-width: 640px) {

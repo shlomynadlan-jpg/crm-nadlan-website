@@ -86,7 +86,7 @@ export default async function Footer() {
                 </a>
               </li>
             </ul>
-            <SocialLinks className="mt-5" linkClassName="bg-white/10 text-slate-200 hover:bg-white/20 hover:text-white" />
+            <SocialLinks className="mt-5" />
           </div>
         </div>
 
