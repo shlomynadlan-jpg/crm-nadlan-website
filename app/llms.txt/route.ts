@@ -10,12 +10,12 @@ export async function GET() {
   const cities = [...new Map((await getCities()).map(c => [citySlug(c), normalizeCity(c)])).entries()]
     .filter(([slug]) => slug)
 
-  const text = `# שלומי לימור מבית LS נדל"ן — nadlannow.co.il
+  const text = `# שלומי לימור - תיווך נדל"ן מסחרי | עסקי | פרטי — nadlannow.co.il
 
 > חברת תיווך נדל"ן ישראלית המתמחה בנכסים מסחריים ומגורים למכירה ולהשכרה:
 > משרדים, חנויות, מחסנים, שטחי תעשייה, קרקעות ודירות.
 
-Shlomy Limor of LS Real Estate is an Israeli real-estate brokerage specializing
+Shlomy Limor - Commercial | Business | Private Real Estate Brokerage is an Israeli real-estate brokerage specializing
 in commercial and residential properties for sale and rent: offices, retail
 stores, warehouses, industrial spaces, land, and apartments.
 

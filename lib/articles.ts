@@ -113,7 +113,7 @@ export const articles: Article[] = [
       ] },
       { type: 'p', text: 'זו הצורה הנכונה להשוות בין נכסים בפ״ת ובכלל — לא לפי המחיר הנקוב, אלא לפי מה שהעסק שלכם באמת ישלם למ״ר נטו כל חודש. פעמים רבות משרד "יקר" בבניין יעיל יוצא זול יותר ממשרד "זול" בבניין בזבזני.' },
       { type: 'tip', text: 'טיפ מהשטח: פ״ת נמצאת בגל בנייה משמעותי של משרדים ל-2026–2028. אם אתם גמישים בזמן, חוזה שכירות שנחתם עכשיו עם כניסה בעוד 6–12 חודשים לבניין חדש ייתן לכם לרוב 5%–10% הנחה על מחיר "מדף" ותקופת גרייס של חודש-חודשיים.' },
-      { type: 'p', text: 'מחפשים משרד להשכרה בפתח תקווה? אנחנו ב-LS נדל״ן מכירים כל בניין, כל בעל נכס וכל טרנד בעיר. שולחים לכם אפשרויות רלוונטיות תוך שעות — 055-2702800 או דרך טופס האתר.' },
+      { type: 'p', text: 'מחפשים משרד להשכרה בפתח תקווה? אנחנו מכירים כל בניין, כל בעל נכס וכל טרנד בעיר. שולחים לכם אפשרויות רלוונטיות תוך שעות — 055-2702800 או דרך טופס האתר.' },
     ],
     blocks_en: [
       { type: 'p', text: 'Over the past decade, Petah Tikva has become one of the strongest office hubs in central Israel. Thanks to its proximity to Tel Aviv, excellent access to highways 4 and 6, the Ayalon and the train, and rents that run 30%–50% below Tel Aviv — it has become the natural choice for tech companies, high-tech firms, startups, and professional offices. After years of guiding transactions in the city, here are the updated 2026 prices, broken down by area.' },
@@ -156,7 +156,7 @@ export const articles: Article[] = [
       ] },
       { type: 'p', text: 'This is the right way to compare properties in Petah Tikva and anywhere — not by the stated price, but by what your business will actually pay per net sqm every month. Very often an "expensive" office in an efficient building comes out cheaper than a "cheap" office in a wasteful one.' },
       { type: 'tip', text: 'Field tip: Petah Tikva is in a major office construction wave for 2026–2028. If you\'re flexible on timing, a lease signed now with entry in 6–12 months to a new building will usually get you a 5%–10% discount off the "list" price and a 1–2 month rent-free period.' },
-      { type: 'p', text: 'Looking for an office to rent in Petah Tikva? At LS Real Estate we know every building, every landlord and every trend in the city. We\'ll send you relevant options within hours — 055-2702800 or via the site\'s contact form.' },
+      { type: 'p', text: 'Looking for an office to rent in Petah Tikva? We know every building, every landlord and every trend in the city. We\'ll send you relevant options within hours — 055-2702800 or via the site\'s contact form.' },
     ],
     blocks_fr: [
       { type: 'p', text: 'Au cours de la dernière décennie, Petah Tikva est devenue l\'un des pôles de bureaux les plus forts du centre d\'Israël. Grâce à sa proximité avec Tel-Aviv, un excellent accès aux autoroutes 4 et 6, à l\'Ayalon et au train, et des loyers 30% à 50% inférieurs à ceux de Tel-Aviv — elle est devenue le choix naturel des entreprises technologiques, des startups et des cabinets professionnels. Après des années de suivi de transactions dans la ville, voici les prix actualisés pour 2026, détaillés par zone.' },
@@ -197,7 +197,7 @@ export const articles: Article[] = [
         'Coût au m² net par mois : ~210 ₪',
       ] },
       { type: 'tip', text: 'Conseil terrain : Petah Tikva connaît une vague majeure de construction de bureaux pour 2026–2028. Si vous êtes flexible sur les délais, un bail signé maintenant avec entrée dans 6–12 mois dans un nouveau bâtiment vous donnera généralement 5% à 10% de remise et 1 à 2 mois de franchise de loyer.' },
-      { type: 'p', text: 'Vous cherchez un bureau à louer à Petah Tikva ? Chez LS Immobilier nous connaissons chaque bâtiment et chaque tendance de la ville. Nous vous envoyons des options pertinentes en quelques heures — 055-2702800.' },
+      { type: 'p', text: 'Vous cherchez un bureau à louer à Petah Tikva ? Nous connaissons chaque bâtiment et chaque tendance de la ville. Nous vous envoyons des options pertinentes en quelques heures — 055-2702800.' },
     ],
   },
   {
@@ -313,7 +313,7 @@ export const articles: Article[] = [
       { type: 'h2', text: '10. Legal Status and Permits' },
       { type: 'p', text: 'Is there a permit for office use? Is the property properly registered? Businesses requiring an operating license (clinics, beauty salons, restaurants) must verify the property can even receive one. A lawyer acting for you — not the landlord — needs to review the contract. Always.' },
       { type: 'tip', text: 'Field tip: Ask to visit the property twice — once in the morning and once in the afternoon. Noise, parking, direct sunlight through the glass — things you don\'t see in one quick tour with the broker.' },
-      { type: 'p', text: 'Looking for an office? At LS Real Estate we go through this entire list together with you, for every property. Talk to us — 055-2702800.' },
+      { type: 'p', text: 'Looking for an office? We go through this entire list together with you, for every property. Talk to us — 055-2702800.' },
     ],
     blocks_fr: [
       { type: 'p', text: 'Vous avez trouvé le bureau de vos rêves ? Avant de signer, arrêtez-vous. Après des centaines de baux que j\'ai accompagnés, je peux vous dire une chose avec certitude : les mauvaises surprises coûteuses ne se trouvent jamais dans le prix au m². Elles se cachent dans les petites clauses. Voici les dix choses que je vérifie pour chaque client — avant qu\'il ne sorte son stylo.' },
@@ -338,7 +338,7 @@ export const articles: Article[] = [
       { type: 'h2', text: '10. Statut juridique et permis' },
       { type: 'p', text: 'Y a-t-il un permis pour un usage de bureau ? Le bien est-il correctement enregistré ? Les entreprises nécessitant une licence d\'exploitation doivent vérifier que le bien peut même en obtenir une. Un avocat mandaté par vous — pas par le propriétaire — doit examiner le contrat. Toujours.' },
       { type: 'tip', text: 'Conseil terrain : demandez à visiter le bien deux fois — une fois le matin et une fois l\'après-midi. Le bruit, le stationnement, le soleil direct à travers les vitres — des choses qu\'on ne voit pas lors d\'une seule visite rapide.' },
-      { type: 'p', text: 'Vous cherchez un bureau ? Chez LS Immobilier, nous passons toute cette liste avec vous, pour chaque bien. Parlez-nous — 055-2702800.' },
+      { type: 'p', text: 'Vous cherchez un bureau ? Nous passons toute cette liste avec vous, pour chaque bien. Parlez-nous — 055-2702800.' },
     ],
     blocks: [
       { type: 'p', text: 'מצאתם משרד שאתם מתים עליו? רגע לפני החתימה, עצרו. אחרי מאות עסקאות שכירות שליוויתי, אני יכול להגיד לכם דבר אחד בביטחון: ההפתעות היקרות אף פעם לא נמצאות במחיר למ״ר. הן מסתתרות בסעיפים הקטנים. הנה עשרת הדברים שאני בודק עבור כל לקוח — לפני שהוא מוציא עט מהכיס.' },
@@ -363,7 +363,7 @@ export const articles: Article[] = [
       { type: 'h2', text: '10. מצב משפטי ורישוי' },
       { type: 'p', text: 'האם יש היתר לשימוש משרדי? האם הנכס רשום כדין? עסקים שדורשים רישיון עסק (מרפאות, מכוני יופי, מסעדנות) חייבים לוודא שהנכס בכלל יכול לקבל אותו. עורך דין מטעמכם — לא מטעם בעל הנכס — צריך לעבור על החוזה. תמיד.' },
       { type: 'tip', text: 'טיפ מהשטח: תבקשו לבקר בנכס פעמיים — פעם בשעות הבוקר ופעם אחר הצהריים. רעש, חניה, שמש ישירה על הזכוכית — דברים שלא רואים בסיור אחד קצר עם המתווך.' },
-      { type: 'p', text: 'מחפשים משרד? אנחנו ב-LS נדל״ן עוברים על כל הרשימה הזאת יחד אתכם, על כל נכס. דברו איתנו — 055-2702800.' },
+      { type: 'p', text: 'מחפשים משרד? אנחנו עוברים על כל הרשימה הזאת יחד אתכם, על כל נכס. דברו איתנו — 055-2702800.' },
     ],
   },
   {

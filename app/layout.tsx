@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.nadlannow.co.il'),
-  title: { default: 'LS נדל"ן', template: '%s | LS נדל"ן' },
+  title: { default: 'שלומי לימור', template: '%s | שלומי לימור' },
   description: 'נדל"ן מסחרי ומגורים — מוצאים לך את הנכס המושלם',
 }
 

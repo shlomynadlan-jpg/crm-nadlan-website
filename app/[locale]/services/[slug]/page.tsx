@@ -44,7 +44,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     areaServed: { '@type': 'Country', name: 'ישראל' },
     provider: {
       '@type': 'RealEstateAgent',
-      name: process.env.NEXT_PUBLIC_COMPANY_NAME || 'LS נדל"ן',
+      name: process.env.NEXT_PUBLIC_COMPANY_NAME || 'שלומי לימור',
       url: BASE,
       telephone: phone,
       employee: { '@type': 'Person', name: AUTHOR },

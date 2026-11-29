@@ -37,7 +37,7 @@ export default function Navbar() {
         <Link href="/" className="shrink-0 h-full flex items-center" style={{ margin: '3px 0' }}>
           <Image
             src="/logo.png"
-            alt="LS נדל״ן"
+            alt="שלומי לימור"
             width={300}
             height={300}
             quality={100}

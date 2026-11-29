@@ -190,7 +190,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     dateModified: article.date,
     inLanguage: 'he',
     author: { '@type': 'Person', name: AUTHOR, jobTitle: 'מתווך נדל"ן מורשה' },
-    publisher: { '@type': 'RealEstateAgent', name: 'LS נדל"ן', url: BASE },
+    publisher: { '@type': 'RealEstateAgent', name: 'שלומי לימור', url: BASE },
     mainEntityOfPage: `${BASE}/blog/${article.slug}`,
   }
 

@@ -5,7 +5,7 @@ export default function WhatsAppFloat() {
       href={`https://wa.me/972${phone}`}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="פתיחת שיחת וואטסאפ עם LS נדל״ן"
+      aria-label="פתיחת שיחת וואטסאפ עם שלומי לימור"
       className="wa-float"
     >
       <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff" aria-hidden="true">

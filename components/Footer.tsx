@@ -7,7 +7,7 @@ import { SERVICES } from '@/lib/services'
 
 export default async function Footer() {
   const t = await getTranslations()
-  const companyName = process.env.NEXT_PUBLIC_COMPANY_NAME || 'LS נדל"ן'
+  const companyName = process.env.NEXT_PUBLIC_COMPANY_NAME || 'שלומי לימור'
   const phone = process.env.NEXT_PUBLIC_COMPANY_PHONE || '055-2702800'
   const email = process.env.NEXT_PUBLIC_COMPANY_EMAIL || 'info@nadlannow.co.il'
   let cities: string[] = []
@@ -27,7 +27,7 @@ export default async function Footer() {
               <span className="font-bold text-xl">{companyName}</span>
             </div>
             <p className="font-semibold mb-2" style={{ color: '#C9A84C' }}>
-              {t('meta.brandName')} {t('meta.brandOf')}
+              {t('meta.siteName')}
             </p>
             <p className="text-slate-400 text-sm leading-relaxed">
               {t('footer.brandDesc')}

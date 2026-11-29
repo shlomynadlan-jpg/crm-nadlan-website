@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     metadataBase: new URL(BASE),
     title: {
       default: t('siteTitle'),
-      template: `%s | ${t('brandName')} ${t('brandOf')}`,
+      template: `%s | ${t('brandName')}`,
     },
     description: t('siteDesc'),
     openGraph: {
@@ -51,8 +51,8 @@ const websiteJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   // Google uses this as the site name shown above search results
-  name: 'שלומי לימור מבית LS נדל"ן',
-  alternateName: ['Shlomy Limor of LS Real Estate', 'LS נדל"ן', 'LS Real Estate', 'LS Nadlan', 'נדלן נאו'],
+  name: 'שלומי לימור - תיווך נדל"ן מסחרי | עסקי | פרטי',
+  alternateName: ['שלומי לימור', 'Shlomy Limor', 'נדלן נאו', 'NADLANNOW'],
   url: BASE,
   inLanguage: ['he', 'en', 'fr', 'ru'],
   potentialAction: {
@@ -66,8 +66,8 @@ const orgJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'RealEstateAgent',
   '@id': `${BASE}/#organization`,
-  name: 'LS נדל"ן',
-  alternateName: ['שלומי לימור מבית LS נדל"ן', 'Shlomy Limor of LS Real Estate', 'LS Real Estate', 'LS Nadlan'],
+  name: 'שלומי לימור',
+  alternateName: ['שלומי לימור - תיווך נדל"ן מסחרי | עסקי | פרטי', 'Shlomy Limor', 'נדלן נאו', 'NADLANNOW'],
   url: BASE,
   logo: `${BASE}/logo.png`,
   image: `${BASE}/logo.png`,

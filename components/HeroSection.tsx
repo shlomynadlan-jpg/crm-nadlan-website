@@ -145,7 +145,7 @@ export default function HeroSection({ totalCount, forSale, forRent, wantedCount,
           }}
         >
           <Link href="/" className="shrink-0 flex items-center">
-            <Image src="/logo.png" alt="LS נדל״ן" width={300} height={300} quality={100} priority
+            <Image src="/logo.png" alt="שלומי לימור" width={300} height={300} quality={100} priority
               style={{ height: 'calc(90px - 6px)', width: 'auto' }} />
             {/* hidden below sm: no room next to phone + flags + menu button */}
             <span className="hidden sm:flex flex-col leading-tight ms-3 whitespace-nowrap">
@@ -347,7 +347,7 @@ export default function HeroSection({ totalCount, forSale, forRent, wantedCount,
               className="text-sm font-bold tracking-widest uppercase mb-5"
               style={{ color: 'rgba(201,168,76,0.85)' }}
             >
-              {t('meta.brandName')} {t('meta.brandOf')} · {t('hero.tagline')}
+              {t('meta.siteName')} · {t('hero.tagline')}
             </p>
 
             <h1

@@ -10,9 +10,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     fr: 'Conditions d\'utilisation',
   }
   const descs: Record<string, string> = {
-    he: 'תקנון ותנאי השימוש באתר LS נדל"ן — קראו את הכללים המלאים לפני השימוש בשירותינו.',
-    en: 'Terms of use for the LS Real Estate website — read the full rules before using our services.',
-    fr: 'Conditions d\'utilisation du site LS Immobilier — lisez les règles complètes avant d\'utiliser nos services.',
+    he: 'תקנון ותנאי השימוש באתר שלומי לימור — קראו את הכללים המלאים לפני השימוש בשירותינו.',
+    en: 'Terms of use for the Shlomy Limor website — read the full rules before using our services.',
+    fr: 'Conditions d\'utilisation du site Shlomy Limor — lisez les règles complètes avant d\'utiliser nos services.',
   }
   return {
     title: titles[locale] ?? titles.he,
@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function TermsPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
-  const companyName = process.env.NEXT_PUBLIC_COMPANY_NAME || 'LS נדל"ן'
+  const companyName = process.env.NEXT_PUBLIC_COMPANY_NAME || 'שלומי לימור'
   const email = process.env.NEXT_PUBLIC_COMPANY_EMAIL || 'info@nadlannow.co.il'
 
   const titles: Record<string, { title: string; subtitle: string }> = {

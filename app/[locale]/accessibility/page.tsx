@@ -10,9 +10,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     fr: 'Déclaration d\'accessibilité',
   }
   const descs: Record<string, string> = {
-    he: 'הצהרת הנגישות של אתר LS נדל"ן — מה עשינו לנגישות ואיך יוצרים קשר',
-    en: 'Accessibility statement for LS Real Estate — what we\'ve done for accessibility and how to contact us',
-    fr: 'Déclaration d\'accessibilité de LS Immobilier — nos actions et comment nous contacter',
+    he: 'הצהרת הנגישות של אתר שלומי לימור — מה עשינו לנגישות ואיך יוצרים קשר',
+    en: 'Accessibility statement for Shlomy Limor — what we\'ve done for accessibility and how to contact us',
+    fr: 'Déclaration d\'accessibilité de Shlomy Limor — nos actions et comment nous contacter',
   }
   return {
     title: titles[locale] ?? titles.he,
@@ -36,7 +36,7 @@ export default async function AccessibilityPage({ params }: { params: Promise<{ 
   if (locale === 'en') return (
     <LegalPage title={title} subtitle={subtitle} updated="13.07.2026">
       <h2>Our Commitment</h2>
-      <p>LS Real Estate is committed to making its website accessible to people with disabilities, in accordance with the Equal Rights for Persons with Disabilities Law, 5758-1998, and the Accessibility Regulations (Adjustments for Internet Service), 5774-2013.</p>
+      <p>Shlomy Limor is committed to making its website accessible to people with disabilities, in accordance with the Equal Rights for Persons with Disabilities Law, 5758-1998, and the Accessibility Regulations (Adjustments for Internet Service), 5774-2013.</p>
       <h2>Accessibility Measures Implemented</h2>
       <ul>
         <li>Semantic HTML structure and proper heading hierarchy.</li>
@@ -62,7 +62,7 @@ export default async function AccessibilityPage({ params }: { params: Promise<{ 
   if (locale === 'fr') return (
     <LegalPage title={title} subtitle={subtitle} updated="13.07.2026">
       <h2>Notre Engagement</h2>
-      <p>LS Immobilier s&apos;engage à rendre son site web accessible aux personnes handicapées, conformément aux lois et réglementations applicables en matière d&apos;accessibilité numérique.</p>
+      <p>Shlomy Limor s&apos;engage à rendre son site web accessible aux personnes handicapées, conformément aux lois et réglementations applicables en matière d&apos;accessibilité numérique.</p>
       <h2>Mesures d&apos;Accessibilité Mises en Place</h2>
       <ul>
         <li>Structure HTML sémantique et hiérarchie de titres appropriée.</li>
@@ -89,7 +89,7 @@ export default async function AccessibilityPage({ params }: { params: Promise<{ 
   return (
     <LegalPage title={title} subtitle={subtitle} updated="13.07.2026">
       <h2>המחויבות שלנו</h2>
-      <p>LS נדל״ן מחויבת להנגשת אתר האינטרנט שלה לאנשים עם מוגבלות, בהתאם לחוק שוויון זכויות לאנשים עם מוגבלות, תשנ״ח–1998, ולתקנות הנגישות (התאמות לשירות אינטרנט), תשע״ד–2013.</p>
+      <p>שלומי לימור מחויב להנגשת אתר האינטרנט שלה לאנשים עם מוגבלות, בהתאם לחוק שוויון זכויות לאנשים עם מוגבלות, תשנ״ח–1998, ולתקנות הנגישות (התאמות לשירות אינטרנט), תשע״ד–2013.</p>
       <h2>אמצעי נגישות שיושמו</h2>
       <ul>
         <li>מבנה HTML סמנטי והיררכיית כותרות תקינה.</li>

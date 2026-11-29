@@ -10,9 +10,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     fr: 'Politique de confidentialité',
   }
   const descs: Record<string, string> = {
-    he: 'מדיניות הפרטיות של אתר LS נדל"ן — איזה מידע נאסף, למה הוא משמש ומהן זכויותיכם',
-    en: 'Privacy Policy of LS Real Estate — what data we collect, how it\'s used, and your rights',
-    fr: 'Politique de confidentialité de LS Immobilier — quelles données nous collectons, leur usage et vos droits',
+    he: 'מדיניות הפרטיות של אתר שלומי לימור — איזה מידע נאסף, למה הוא משמש ומהן זכויותיכם',
+    en: 'Privacy Policy of Shlomy Limor — what data we collect, how it\'s used, and your rights',
+    fr: 'Politique de confidentialité de Shlomy Limor — quelles données nous collectons, leur usage et vos droits',
   }
   return {
     title: titles[locale] ?? titles.he,
@@ -128,7 +128,7 @@ function PrivacyFr({ companyName, phone, email }: { companyName: string; phone: 
 
 export default async function PrivacyPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
-  const companyName = process.env.NEXT_PUBLIC_COMPANY_NAME || 'LS נדל"ן'
+  const companyName = process.env.NEXT_PUBLIC_COMPANY_NAME || 'שלומי לימור'
   const phone = process.env.NEXT_PUBLIC_COMPANY_PHONE || '055-2702800'
   const email = process.env.NEXT_PUBLIC_COMPANY_EMAIL || 'info@nadlannow.co.il'
 

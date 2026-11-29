@@ -13,8 +13,8 @@ const LICENSE = '3151306'
 const PHONE = '055-2702800'
 const WHATSAPP = 'https://wa.me/972552702800'
 const PHOTO = '/shlomy-limor.webp' // square, 1254×1254; the bottom third is a name/phone banner
-const TITLE = 'שלומי לימור – תיווך נדל״ן בפתח תקווה | NADLANNOW מבית LS נדל״ן'
-const DESC = 'שלומי לימור, מתווך מורשה (רישיון 3151306), NADLANNOW מבית LS נדל״ן: משרדים, מחסנים, מרלו״גים, תעשייה, חנויות, נכסים מניבים, מגורים ותיווך עסקים בפתח תקווה, גוש דן והשרון.'
+const TITLE = 'שלומי לימור – תיווך נדל״ן בפתח תקווה | NADLANNOW'
+const DESC = 'שלומי לימור, מתווך מורשה (רישיון 3151306), NADLANNOW: משרדים, מחסנים, מרלו״גים, תעשייה, חנויות, נכסים מניבים, מגורים ותיווך עסקים בפתח תקווה, גוש דן והשרון.'
 
 const FIELDS = [
   { icon: '🏢', name: 'משרדים', text: 'השכרה ומכירה של משרדים, ממשרד קטן ועד קומה שלמה.', href: '/services/office-retail-brokerage-leasing' },
@@ -78,7 +78,7 @@ export default async function ShlomyLimorPage() {
       url,
       telephone: '+972-55-2702800',
       email,
-      worksFor: { '@type': 'RealEstateAgent', '@id': `${BASE}/#organization`, name: 'LS נדל"ן', url: BASE },
+      worksFor: { '@type': 'RealEstateAgent', '@id': `${BASE}/#organization`, name: 'שלומי לימור', url: BASE },
       workLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressLocality: 'פתח תקווה', addressCountry: 'IL' } },
       hasCredential: {
         '@type': 'EducationalOccupationalCredential',
@@ -125,7 +125,7 @@ export default async function ShlomyLimorPage() {
                 <span className="absolute inset-0 bg-no-repeat" style={{ backgroundImage: `url(${PHOTO})`, backgroundSize: '165%', backgroundPosition: '50% 5%' }} />
               </div>
               <div>
-                <p className="text-[#E6C766] font-semibold tracking-wide text-sm mb-3">מתווך נדל״ן מורשה · מבית LS נדל״ן</p>
+                <p className="text-[#E6C766] font-semibold tracking-wide text-sm mb-3">מתווך נדל״ן מורשה</p>
                 <h1 className="text-3xl md:text-5xl font-extrabold leading-tight mb-4">
                   {NAME}
                   <span className="sr-only"> – </span>
@@ -258,7 +258,7 @@ export default async function ShlomyLimorPage() {
                 </li>
               </ul>
               <p className="mt-8 text-sm text-blue-100">
-                <Link href="/about" className="underline underline-offset-2 hover:text-white">על LS נדל״ן</Link>
+                <Link href="/about" className="underline underline-offset-2 hover:text-white">על העסק</Link>
                 {' · '}
                 <Link href="/properties" className="underline underline-offset-2 hover:text-white">כל הנכסים</Link>
               </p>

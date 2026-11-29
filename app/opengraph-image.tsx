@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og'
 
 export const runtime = 'edge'
-export const alt = 'LS נדל"ן — נכסים מסחריים ומגורים למכירה ולהשכרה'
+export const alt = 'שלומי לימור - תיווך נדל"ן מסחרי | עסקי | פרטי'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -36,11 +36,11 @@ export default function OgImage() {
             marginBottom: 40,
           }}
         >
-          LS
+          ש״ל
         </div>
-        <div style={{ fontSize: 72, fontWeight: 800, display: 'flex' }}>LS נדל&quot;ן</div>
+        <div style={{ fontSize: 72, fontWeight: 800, display: 'flex' }}>שלומי לימור</div>
         <div style={{ fontSize: 34, color: '#C9A84C', marginTop: 20, display: 'flex' }}>
-          נכסים מסחריים ומגורים • למכירה ולהשכרה
+          תיווך נדל&quot;ן מסחרי | עסקי | פרטי
         </div>
         <div style={{ fontSize: 26, color: '#BFDBFE', marginTop: 30, display: 'flex' }}>
           www.nadlannow.co.il

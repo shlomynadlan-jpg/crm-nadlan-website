@@ -152,7 +152,7 @@ export default async function PropertyPage({ params }: { params: Promise<{ id: s
         priceCurrency: 'ILS',
       } : {}),
       availability: 'https://schema.org/InStock',
-      seller: { '@type': 'RealEstateAgent', name: 'LS נדל"ן', telephone: '+972-55-2702800' },
+      seller: { '@type': 'RealEstateAgent', name: 'שלומי לימור', telephone: '+972-55-2702800' },
     },
   }
 
