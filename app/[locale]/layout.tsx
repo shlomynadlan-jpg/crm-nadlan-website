@@ -11,6 +11,7 @@ import { routing } from '@/i18n/routing'
 import AccessibilityWidget from '@/components/AccessibilityWidget'
 import CookieNotice from '@/components/CookieNotice'
 import WhatsAppFloat from '@/components/WhatsAppFloat'
+import SocialFloat from '@/components/SocialFloat'
 import '../globals.css'
 
 export function generateStaticParams() {
@@ -150,6 +151,7 @@ export default async function LocaleLayout({
           {children}
           <CookieNotice />
           <WhatsAppFloat />
+          <SocialFloat />
           <AccessibilityWidget />
         </NextIntlClientProvider>
         <Analytics />
