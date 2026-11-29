@@ -347,7 +347,7 @@ export default function HeroSection({ totalCount, forSale, forRent, wantedCount,
               className="text-sm font-bold tracking-widest uppercase mb-5"
               style={{ color: 'rgba(201,168,76,0.85)' }}
             >
-              {t('meta.siteName')} · {t('hero.tagline')}
+              {t('meta.siteName')}
             </p>
 
             <h1
