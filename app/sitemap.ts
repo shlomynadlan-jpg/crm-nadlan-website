@@ -24,8 +24,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   )
 
   // Service pages are Hebrew-only for now (other locales are noindex)
-  const serviceEntries: MetadataRoute.Sitemap = SERVICES.map(s => ({
-    url: `${BASE}/he/services/${s.slug}`,
+  const serviceEntries: MetadataRoute.Sitemap = ['', ...SERVICES.map(s => `/${s.slug}`)].map(p => ({
+    url: `${BASE}/he/services${p}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.85,
