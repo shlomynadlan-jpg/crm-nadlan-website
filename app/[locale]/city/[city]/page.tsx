@@ -5,9 +5,11 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import PropertyCard from '@/components/PropertyCard'
 import ContactForm from '@/components/ContactForm'
-import { getProperties } from '@/lib/properties'
+import { getProperties, getPropertyTypes } from '@/lib/properties'
 import { notFound } from 'next/navigation'
 import { citySlug, cityFromSlug, normalizeCity } from '@/lib/cities'
+import { cityStats } from '@/lib/city-stats'
+import { CITY_CONTENT } from '@/lib/city-content'
 import { buildSeo, INDEXED, OG_IMAGE, OG_LOCALE } from '@/lib/alternates'
 import { tr } from '@/lib/terms'
 
@@ -43,8 +45,9 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
 
   const forSale = properties.filter(p => p.deal_type?.includes('מכירה'))
   const forRent = properties.filter(p => p.deal_type?.includes('השכרה'))
-  const types = [...new Set(properties.flatMap(p =>
-    Array.isArray(p.property_type) ? p.property_type : [p.property_type]).filter(Boolean))]
+  const stats = cityStats(properties.map(p => ({ ...p, types: getPropertyTypes(p).split(', ').filter(Boolean) })))
+  const content = locale === 'he' ? CITY_CONTENT[normalizeCity(city)] : undefined
+  const num = (n: number) => n.toLocaleString('he-IL')
 
   const breadcrumbJsonLd = {
     '@context': 'https://schema.org',
@@ -119,6 +122,29 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
               <p className="text-slate-400 mt-2">{t('emptySub')}</p>
             </div>
           )}
+
+          {/* City content + market snapshot (from listed properties only) */}
+          <div className="max-w-3xl mx-auto mb-14 text-slate-700 leading-relaxed">
+            {content && (
+              <section className="mb-10">
+                <h2 className="text-2xl font-bold text-slate-900 mb-4">{content.heading}</h2>
+                {content.paragraphs.map((p, i) => <p key={i} className="mb-4">{p}</p>)}
+              </section>
+            )}
+            <section className="rounded-2xl border border-slate-200 p-6">
+              <h2 className="text-xl font-bold text-slate-900 mb-4">{t('marketTitle', { city: cityName })}</h2>
+              <ul className="space-y-2">
+                <li>
+                  <strong>{t('marketTypes')}:</strong>{' '}
+                  {stats.types.map(([type, n]) => `${tr(type, locale)} (${n})`).join(', ')}
+                </li>
+                {stats.minSize && stats.maxSize && <li>{t('marketSizes', { min: num(stats.minSize), max: num(stats.maxSize) })}</li>}
+                {stats.rentPerSqm && <li>{t('marketRent', { value: num(stats.rentPerSqm) })}</li>}
+                {stats.salePerSqm && <li>{t('marketSale', { value: num(stats.salePerSqm) })}</li>}
+              </ul>
+              <p className="text-sm text-slate-500 mt-4">{t('marketNote', { count: properties.length })}</p>
+            </section>
+          </div>
 
           {/* CTA + form */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">

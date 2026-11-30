@@ -200,7 +200,13 @@
     "emptySub": "But we have off-market properties — leave your details and we'll get back to you",
     "ctaTitle": "Looking for a property in {city}?",
     "ctaPara1": "If you're looking for a property in {city} — for sale, rent, or investment — the LS Real Estate team is here to help.",
-    "ctaPara2": "We have access to off-market properties and proven experience in the local market."
+    "ctaPara2": "We have access to off-market properties and proven experience in the local market.",
+    "marketTitle": "The {city} market, based on our listings",
+    "marketTypes": "Property types",
+    "marketSizes": "Sizes: {min}–{max} m²",
+    "marketRent": "Median rent: ₪{value} per m² per month",
+    "marketSale": "Median sale price: ₪{value} per m²",
+    "marketNote": "Calculated from the {count} listings currently published, excluding price-on-request listings. Not a valuation."
   },
   "contactPage": {
     "title": "Contact Us",

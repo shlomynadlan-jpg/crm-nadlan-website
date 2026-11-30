@@ -200,7 +200,13 @@
     "emptySub": "Mais nous avons des biens non publiés — laissez vos coordonnées et nous vous recontacterons",
     "ctaTitle": "Cherchez-vous un bien à {city} ?",
     "ctaPara1": "Si vous cherchez un bien à {city} — pour vente, location ou investissement — l'équipe LS Immobilier est là pour vous aider.",
-    "ctaPara2": "Nous avons accès à des biens non publiés et une expérience avérée sur le marché local."
+    "ctaPara2": "Nous avons accès à des biens non publiés et une expérience avérée sur le marché local.",
+    "marketTitle": "Le marché de {city} selon nos annonces",
+    "marketTypes": "Types de biens",
+    "marketSizes": "Surfaces : {min}–{max} m²",
+    "marketRent": "Loyer médian : {value} ₪ par m² par mois",
+    "marketSale": "Prix de vente médian : {value} ₪ par m²",
+    "marketNote": "Calculé à partir des {count} annonces publiées, hors biens à prix sur demande. Ce n'est pas une estimation."
   },
   "contactPage": {
     "title": "Contactez-nous",
