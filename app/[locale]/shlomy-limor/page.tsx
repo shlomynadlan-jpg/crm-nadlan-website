@@ -32,6 +32,16 @@ const FIELDS = [
 ]
 
 const ZONES = ['קריית אריה', 'סגולה', 'רמת סיב']
+// Press mentions (shown on the page + Person.subjectOf). Add new articles here.
+const MEDIA = [
+  {
+    source: 'פתח תקווה NEWS',
+    title: 'צפו בביקור: פרויקט בזל פארק פתח תקווה קיבל טופס 4 – נכנס חזק לשלב השיווק',
+    url: 'https://www.ptnews.co.il/42065',
+    date: '2025-08-14',
+    dateLabel: 'אוגוסט 2025',
+  },
+]
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params
@@ -86,6 +96,13 @@ export default async function ShlomyLimorPage({ params }: { params: Promise<{ lo
       knowsAbout: [...FIELDS.map(f => f.name), 'נדל״ן מסחרי'],
       // Same person on other platforms — lets search/AI engines merge the profiles into one entity
       sameAs: SOCIAL.map(s => s.href),
+      subjectOf: MEDIA.map(m => ({
+        '@type': 'NewsArticle',
+        headline: m.title,
+        url: m.url,
+        datePublished: m.date,
+        publisher: { '@type': 'Organization', name: m.source },
+      })),
     },
   }
   const breadcrumbJsonLd = {
@@ -219,6 +236,22 @@ export default async function ShlomyLimorPage({ params }: { params: Promise<{ lo
               על החברה ודרך העבודה
             </Link>
           </div>
+        </section>
+
+        {/* Press */}
+        <section aria-labelledby="press-title" className="max-w-5xl mx-auto px-4 sm:px-6 pb-14">
+          <h2 id="press-title" className="text-2xl md:text-3xl font-extrabold text-slate-900 mb-6">בתקשורת</h2>
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {MEDIA.map(m => (
+              <li key={m.url}>
+                <a href={m.url} target="_blank" rel="noopener noreferrer" className="group flex h-full flex-col rounded-2xl bg-white p-5 ring-1 ring-slate-200 transition hover:shadow-md hover:ring-[#0077B6]/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0077B6]">
+                  <span className="text-sm font-semibold text-[#8A6A1E] mb-2">{m.source} · {m.dateLabel}</span>
+                  <span className="font-bold text-slate-900 leading-snug group-hover:text-[#0077B6]">{m.title}</span>
+                  <span className="mt-3 text-sm text-[#0077B6] font-semibold">לכתבה המלאה ←<span className="sr-only"> (נפתח בחלון חדש)</span></span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </section>
 
         {/* Contact */}
